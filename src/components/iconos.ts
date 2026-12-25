@@ -1,0 +1,17 @@
+export {
+  RiHome4Line,
+  RiAccountPinCircleLine,
+  RiToolsLine,
+  RiBriefcase2Line,
+  RiMessage3Line,
+  RiWhatsappLine,
+  RiMailLine,
+  RiInstagramLine,
+  RiYoutubeLine,
+  RiPinterestLine,
+  RiTwitterXFill,
+  RiArrowRightUpLine,
+  RiComputerLine,
+  RiBarChartBoxLine,
+  RiGraduationCapLine,
+} from "react-icons/ri";

@@ -1,23 +1,17 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
-  content: [
-    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
-  ],
+  content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"],
   theme: {
     extend: {
       colors: {
-        // secondary: "#F13024",
         secondary: "#f5741c",
+        noche: "#1f1934",
+        ciruela: "#2b2148",
       },
-      backgroundImage: {
-        explosion: "url('/assets/bg-explosion.png')",
+      fontFamily: {
+        sans: ['"Figtree Variable"', "Segoe UI", "system-ui", "sans-serif"],
       },
-      // animation: {
-      //   "bounce-slow": "bounce 3s infinite ",
-      // },
     },
   },
   plugins: [],

@@ -2,37 +2,72 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  background: #1f1934;
-  color: #fff;
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply flex min-h-screen flex-col bg-noche text-[17px] leading-relaxed text-white antialiased;
+    min-height: 100svh;
+  }
+  :focus-visible {
+    outline: 3px solid #f5741c;
+    outline-offset: 3px;
+  }
+  ::selection {
+    background-color: rgba(245, 116, 28, 0.45);
+  }
 }
 
-::selection {
-  background-color: rgba(74, 47, 189, 0.5);
+@layer components {
+  .contenedor {
+    @apply mx-auto w-full max-w-6xl px-5 md:px-8;
+  }
+  .titular {
+    font-family: "Prosto One", "Trebuchet MS", sans-serif;
+    @apply leading-tight;
+    text-wrap: balance;
+  }
+  .tarjeta {
+    @apply rounded-3xl bg-ciruela;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.07);
+  }
+  .etiqueta {
+    @apply rounded-full bg-white/10 px-3 py-1 text-[15px] text-white/85;
+  }
+  .boton {
+    @apply inline-flex min-h-[52px] items-center justify-center gap-2 rounded-2xl px-6 py-3 text-center font-semibold transition-all duration-300;
+  }
+  .boton-lleno {
+    @apply bg-secondary text-noche hover:shadow-[0_10px_34px_-8px_#f5741c];
+  }
+  .boton-linea {
+    @apply border-2 border-white/60 hover:border-white hover:bg-white/10;
+  }
+  .portada {
+    background: linear-gradient(90deg, rgba(170, 54, 124, 0.42), rgba(74, 47, 189, 0.42)), #17132a;
+  }
 }
 
-#cover {
-  background: linear-gradient(
-    90.21deg,
-    rgba(170, 54, 124, 0.5) -5.91%,
-    rgba(74, 47, 189, 0.5) 111.58%
-  );
-  display: flex;
-  min-height: 100vh;
-  background-repeat: no-repeat;
-  background-size: cover;
+/* Entrada suave: el contenido se ve aunque no cargue JavaScript. */
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
 }
-
-.currentIconPage svg {
-  stroke: #f5741c;
-  fill: #f5741c;
+.entra {
+  animation: subir 0.7s cubic-bezier(0.2, 0.7, 0.3, 1) both;
 }
-
-.swiper-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet,
-.swiper-pagination-horizontal.swiper-pagination-bullets
-  .swiper-pagination-bullet {
-  background-color: #f5741c;
+.entra-2 {
+  animation-delay: 0.12s;
 }
-max-w-sm.mb-10.text-xl.md\:max-w-2xl.md\:mx-0.md\:mb-16.md\:text-xl {
-  text-align: justify;
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
