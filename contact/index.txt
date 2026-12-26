@@ -1,8 +1,8 @@
-1:HL["/MiPaginaWeb/_next/static/css/c4fc2ed00a7d80f0.css",{"as":"style"}]
-0:["oEFR2wIidJfsDeSzRAOuq",[[["",{"children":["(routes)",{"children":["contact",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/MiPaginaWeb/_next/static/css/c4fc2ed00a7d80f0.css","precedence":"next"}]],"$L3"]]]]
-4:I{"id":8426,"chunks":["929:static/chunks/4f9d9cd8-d6d57671539eac20.js","685:static/chunks/685-c9a0fcd27a93746a.js","185:static/chunks/app/layout-ca125c5d605d7089.js"],"name":"Navegacion","async":false}
-5:I{"id":7767,"chunks":["272:static/chunks/webpack-6be507b38619c457.js","971:static/chunks/fd9d1056-186bb04d793e8055.js","596:static/chunks/596-40b265f967004438.js"],"name":"default","async":false}
-6:I{"id":7920,"chunks":["272:static/chunks/webpack-6be507b38619c457.js","971:static/chunks/fd9d1056-186bb04d793e8055.js","596:static/chunks/596-40b265f967004438.js"],"name":"default","async":false}
+1:HL["/MiPaginaWeb/_next/static/css/a444315bbe5c4141.css",{"as":"style"}]
+0:["uMz4mq7gMnmlKpJLjp6VD",[[["",{"children":["(routes)",{"children":["contact",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],"$L2",[[["$","link","0",{"rel":"stylesheet","href":"/MiPaginaWeb/_next/static/css/a444315bbe5c4141.css","precedence":"next"}]],"$L3"]]]]
+4:I{"id":8426,"chunks":["929:static/chunks/4f9d9cd8-d6d57671539eac20.js","685:static/chunks/685-c9a0fcd27a93746a.js","185:static/chunks/app/layout-a3caea89f69738fe.js"],"name":"Navegacion","async":false}
+5:I{"id":7767,"chunks":["272:static/chunks/webpack-9dfffbd32bcbc033.js","971:static/chunks/fd9d1056-186bb04d793e8055.js","596:static/chunks/596-40b265f967004438.js"],"name":"default","async":false}
+6:I{"id":7920,"chunks":["272:static/chunks/webpack-9dfffbd32bcbc033.js","971:static/chunks/fd9d1056-186bb04d793e8055.js","596:static/chunks/596-40b265f967004438.js"],"name":"default","async":false}
 7:I{"id":6685,"chunks":["685:static/chunks/685-c9a0fcd27a93746a.js","222:static/chunks/222-34d2def143fcb932.js","728:static/chunks/app/(routes)/contact/page-2075a0c50109c3e9.js"],"name":"","async":false}
 a:I{"id":6803,"chunks":["685:static/chunks/685-c9a0fcd27a93746a.js","222:static/chunks/222-34d2def143fcb932.js","728:static/chunks/app/(routes)/contact/page-2075a0c50109c3e9.js"],"name":"CopiarCorreo","async":false}
 b:I{"id":3222,"chunks":["685:static/chunks/685-c9a0fcd27a93746a.js","222:static/chunks/222-34d2def143fcb932.js","728:static/chunks/app/(routes)/contact/page-2075a0c50109c3e9.js"],"name":"Image","async":false}
