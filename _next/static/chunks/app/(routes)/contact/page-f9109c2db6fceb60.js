@@ -1,9 +1,0 @@
-(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[728],{7898:function(e,o,r){Promise.resolve().then(r.t.bind(r,6685,23)),Promise.resolve().then(r.t.bind(r,3222,23)),Promise.resolve().then(r.bind(r,1478))},1478:function(e,o,r){"use strict";r.r(o),r.d(o,{CopiarCorreo:function(){return a}});var t=r(7437),n=r(2265);let i={whatsappVisible:"+56 9 9915 8553",whatsappUrl:"https://wa.me/56999158553?text=".concat(encodeURIComponent("Hola Jord\xe1n, vi tu p\xe1gina y quiero conversar sobre un proyecto.")),correo:"jordanovallelabrin@gmail.com"};function a(){let[e,o]=(0,n.useState)("Copiar correo"),r=async()=>{try{await navigator.clipboard.writeText(i.correo),o("Correo copiado")}catch(e){o("No se pudo copiar")}setTimeout(()=>o("Copiar correo"),2500)};return(0,t.jsx)("button",{type:"button",onClick:r,className:"boton boton-linea","aria-live":"polite",children:e})}},622:function(e,o,r){"use strict";/**
- * @license React
- * react-jsx-runtime.production.min.js
- *
- * Copyright (c) Meta Platforms, Inc. and affiliates.
- *
- * This source code is licensed under the MIT license found in the
- * LICENSE file in the root directory of this source tree.
- */var t=r(2265),n=Symbol.for("react.element"),i=Symbol.for("react.fragment"),a=Object.prototype.hasOwnProperty,c=t.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner,s={key:!0,ref:!0,__self:!0,__source:!0};function u(e,o,r){var t,i={},u=null,l=null;for(t in void 0!==r&&(u=""+r),void 0!==o.key&&(u=""+o.key),void 0!==o.ref&&(l=o.ref),o)a.call(o,t)&&!s.hasOwnProperty(t)&&(i[t]=o[t]);if(e&&e.defaultProps)for(t in o=e.defaultProps)void 0===i[t]&&(i[t]=o[t]);return{$$typeof:n,type:e,key:u,ref:l,props:i,_owner:c.current}}o.Fragment=i,o.jsx=u,o.jsxs=u},7437:function(e,o,r){"use strict";e.exports=r(622)}},function(e){e.O(0,[685,222,971,596,744],function(){return e(e.s=7898)}),_N_E=e.O()}]);
