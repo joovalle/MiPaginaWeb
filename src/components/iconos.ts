@@ -8,7 +8,6 @@ export {
   RiMailLine,
   RiInstagramLine,
   RiYoutubeLine,
-  RiPinterestLine,
   RiTwitterXFill,
   RiArrowRightUpLine,
   RiComputerLine,

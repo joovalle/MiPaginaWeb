@@ -1,10 +1,9 @@
 import { contacto, redes } from "@/data/sitio";
-import { RiInstagramLine, RiPinterestLine, RiTwitterXFill, RiYoutubeLine } from "./iconos";
+import { RiInstagramLine, RiTwitterXFill, RiYoutubeLine } from "./iconos";
 
 const iconos: Record<string, typeof RiInstagramLine> = {
   Instagram: RiInstagramLine,
   YouTube: RiYoutubeLine,
-  Pinterest: RiPinterestLine,
   X: RiTwitterXFill,
 };
 

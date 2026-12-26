@@ -11,12 +11,20 @@ export const contacto = {
   correo: "jordanovallelabrin@gmail.com",
 };
 
+// Números de "Sobre mí". Al agregar un proyecto o un cliente, cambia también el valor.
 export const cifras = [
-  { valor: 11, texto: "años de experiencia profesional" },
-  { valor: 2, texto: "clientes satisfechos" },
-  { valor: 5, texto: "proyectos finalizados" },
-  { valor: 6, texto: "herramientas de análisis" },
-];
+  { id: "experiencia", valor: 11, texto: "años de experiencia profesional" },
+  { id: "clientes", valor: 2, texto: "clientes satisfechos" },
+  { id: "proyectos", valor: 5, texto: "proyectos finalizados" },
+  { id: "herramientas", valor: 6, texto: "herramientas de análisis" },
+] as const;
+
+// Quinto proyecto: solo aparece en los números, no en la página de proyectos.
+export const estePortafolio = {
+  titulo: "Este portafolio",
+  tipo: "Sitio web personal",
+  descripcion: "Lo estás viendo ahora: pensado para verse bien en celular y computador.",
+};
 
 export const trayectoria = [
   {
@@ -97,6 +105,5 @@ export const proyectos: Proyecto[] = [
 export const redes = [
   { nombre: "Instagram", url: "https://www.instagram.com/jordanovallelabrin/" },
   { nombre: "YouTube", url: "https://youtube.com/@jordanovalle633" },
-  { nombre: "Pinterest", url: "https://www.pinterest.cl/jordanovallelabrin/" },
   { nombre: "X", url: "https://twitter.com/JordanRuben_" },
 ];

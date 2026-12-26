@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { asset, cifras, habilidades, trayectoria } from "@/data/sitio";
+import { Cifras } from "@/components/Cifras";
+import { asset, habilidades, trayectoria } from "@/data/sitio";
 
 export const metadata: Metadata = { title: "Sobre mí" };
 
@@ -32,16 +33,7 @@ export default function SobreMi() {
         </div>
       </section>
 
-      <section className="bg-secondary text-noche">
-        <dl className="contenedor grid grid-cols-2 gap-x-6 gap-y-7 py-9 md:grid-cols-4">
-          {cifras.map(({ valor, texto }) => (
-            <div key={texto} className="flex flex-col-reverse justify-end">
-              <dt className="font-medium leading-snug">{texto}</dt>
-              <dd className="titular text-5xl">{valor}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
+      <Cifras />
 
       <section className="contenedor grid gap-10 py-14 md:grid-cols-3 md:py-20">
         {trayectoria.map(({ titulo, items }) => (

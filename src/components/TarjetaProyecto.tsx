@@ -2,7 +2,7 @@ import Image from "next/image";
 import { asset, type Proyecto } from "@/data/sitio";
 import { RiArrowRightUpLine } from "./iconos";
 
-function PanelIlustrado() {
+export function PanelIlustrado() {
   const barras = [46, 72, 58, 96, 80, 120, 104, 138];
   return (
     <svg viewBox="0 0 640 400" className="h-full w-full" role="img" aria-label="Ilustración de un panel con gráficos">
