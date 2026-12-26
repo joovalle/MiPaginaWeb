@@ -49,7 +49,7 @@ function Experiencia() {
       <ol className="mt-6 grid gap-6 md:grid-cols-2 md:gap-0">
         {trabajos.map(({ nombre, fecha }) => (
           <li key={nombre} className="relative border-l-4 border-secondary pl-5 md:border-l-0 md:border-t-4 md:pl-0 md:pt-5">
-            <span className="absolute -left-[12px] top-1 h-5 w-5 rounded-full border-4 border-secondary bg-noche md:-top-[12px] md:left-0" />
+            <span className="absolute -left-[12px] top-1 h-5 w-5 rounded-full border-4 border-secondary bg-ciruela md:-top-[12px] md:left-0" />
             <span className="block text-xl font-semibold">{nombre}</span>
             <span className="text-secondary">{fecha}</span>
           </li>
@@ -187,7 +187,7 @@ export function Cifras() {
   const Panel = paneles[activa];
 
   return (
-    <section className="bg-secondary text-noche" aria-label="Mi trabajo en números">
+    <section className="bg-[#161127]" aria-label="Mi trabajo en números">
       <div className="contenedor py-8 md:py-12">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
           {cifras.map(({ id, valor, texto }) => (
@@ -200,9 +200,9 @@ export function Cifras() {
                 setActiva(id);
                 setVuelta((v) => v + 1);
               }}
-              className="rounded-3xl bg-noche/10 p-4 text-left transition-all duration-300 hover:-translate-y-1 hover:bg-noche/20 aria-pressed:bg-noche aria-pressed:text-white md:p-6"
+              className="group flex flex-col rounded-3xl bg-ciruela p-4 text-left ring-1 ring-inset ring-white/10 transition-all duration-300 hover:-translate-y-1 hover:ring-secondary aria-pressed:bg-secondary aria-pressed:text-noche aria-pressed:ring-secondary md:p-6"
             >
-              <span className="titular block text-5xl md:text-6xl">
+              <span className="titular block text-5xl text-secondary group-aria-pressed:text-noche md:text-6xl">
                 <span className="sr-only">{valor}</span>
                 <span aria-hidden>
                   <Contador valor={valor} vuelta={activa === id ? vuelta : 0} />
@@ -212,7 +212,7 @@ export function Cifras() {
             </button>
           ))}
         </div>
-        <div id="detalle-cifra" className="mt-3 rounded-3xl bg-noche p-5 text-white md:p-9">
+        <div id="detalle-cifra" className="mt-3 rounded-3xl bg-ciruela p-5 ring-1 ring-inset ring-white/10 md:p-9">
           <div key={activa} className="entra">
             <Panel />
           </div>
